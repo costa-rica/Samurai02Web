@@ -1,38 +1,151 @@
 .form {
-    width: 100%;
-    max-width: 500px;
-  }
-  
-  .divInputGroup {
-    display: flex;
-    align-items: center;
-    margin-bottom: 15px;
-  }
-  
-  .divInputGroup label {
-    /* width: 150px; */
-    font-weight: bold;
-    text-align: right;
-    padding-right: 10px;
-  }
-  
-  .inputField {
-    flex: 1;
-    padding: 8px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-  }
-  
-  .submitButton {
-    width: 100%;
-    padding: 10px;
-    background-color: #007bff;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-  }
-  
-  .submitButton:hover {
-    background-color: #0056b3;
-  }
+  width: 100%;
+  max-width: 500px;
+}
+
+.divInputGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.divInputGroup label {
+  font-weight: bold;
+  white-space: nowrap;
+  padding-right: 4px;
+}
+
+.inputField {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #d5d7db;
+  border-radius: 6px;
+}
+
+.submitButton {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.02s ease-in, background-color 0.12s ease-in;
+}
+
+.submitButton:hover {
+  background-color: #0056b3;
+}
+
+.submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.statusMsg {
+  margin-top: 8px;
+  color: #2f6f2f;
+  font-size: 0.95rem;
+}
+
+.btnDeleteUserContextFile {
+  width: 100%;
+  padding: 10px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.02s ease-in, background-color 0.12s ease-in;
+}
+
+.btnDeleteUserContextFile:hover {
+  background-color: #cc0000;
+}
+
+.btnDeleteUserContextFile:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== Chat ===== */
+
+.divChatGroup {
+  margin-top: 28px;
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.divChatHistory {
+  height: 10rem;                /* as requested */
+  overflow: auto;               /* scrollable */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #e4e6eb;
+  border-radius: 10px;
+  background: #fafbfc;
+}
+
+/* Base bubble */
+.message {
+  max-width: 80%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  line-height: 1.35;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+/* User (right-aligned, gray-ish font) */
+.fromUser {
+  align-self: flex-end;            /* right side */
+  color: #4b5563;                  /* gray-ish text */
+  background: #eef0f3;             /* light gray bubble */
+  border: 1px solid #e1e4e8;
+  font-weight: 500;
+}
+
+/* Samurai (left-aligned, bold) */
+.fromSamurai {
+  align-self: flex-start;          /* left side */
+  background: #ffffff;
+  border: 1px solid #e1e4e8;
+  font-weight: 700;                /* bold */
+  color: #0f172a;
+}
+
+/* Input area */
+.divChatInputGroup {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.chatInput {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #d5d7db;
+  border-radius: 10px;
+  outline: none;
+}
+
+.chatInput:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0,123,255,0.12);
+}
+
+.chatSendButton {
+  width: auto;              /* don’t stretch full width in chat area */
+  padding: 10px 16px;
+}
+
+/* Optional: smooth “press” micro‑feedback */
+.submitButton:active {
+  transform: translateY(1px);
+}
