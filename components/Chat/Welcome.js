@@ -101,6 +101,17 @@ export default function Welcome() {
             <p aria-live="polite" className={styles.statusMsg}>{status}</p>
           )}
         </div>
+        <div className={styles.divChatGroup}>
+          <h3>Chat</h3>
+
+          <div className={styles.divChatHistory}></div>
+          <div className={styles.divChatInputGroup}>
+            <div className={styles.divChatInput}></div>
+            <div className={styles.divChatInputButtons}>
+              <button className={styles.submitButton}> Send </button>
+            </div>
+          </div>
+        </div>
       </main>
     </TemplateView>
   );
