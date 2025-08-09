@@ -1,0 +1,41 @@
+/* ----------
+
+    Summary Statistics Group
+
+---------- */
+.divArticleSummaryStatisticsGroupSuper {
+  display: flex;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 4px solid gray;
+  border-radius: 0.5rem;
+}
+.divArticleSummaryStatisticsGroup {
+  background-color: var(--gray-medium);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+}
+.divArticlesSummaryStatisticsTitle {
+  display: flex;
+  justify-content: center;
+}
+.divArticlesSummaryStatisticsMetric {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.divArticleSummaryStatisticsGroupTransparent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+.divArticlesSummaryStatisticsMetricParenthesesDiv {
+  font-size: 12px;
+  width: 100%;
+  text-align: center;
+}
